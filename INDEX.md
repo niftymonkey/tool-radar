@@ -1,6 +1,6 @@
 # Tool Radar Index
 
-Last refreshed 2026-09-07. 90 tools across 23 problem areas.
+Last refreshed 2026-11-30. 90 tools across 23 problem areas.
 
 ## auth
 
@@ -51,7 +51,7 @@ Last refreshed 2026-09-07. 90 tools across 23 problem areas.
 - [Neon](tools/neon.md) `assess`: Serverless PostgreSQL database that scales compute to zero when idle, bills per second of active compute, and adds Git-style database branching for ephemeral dev/test environments.
 - [PlanetScale](tools/planetscale.md) `assess`: Managed database platform offering Vitess-based MySQL and managed Postgres, known for Git-style branching and zero-downtime, non-blocking schema changes.
 - [Prisma Postgres](tools/prisma-postgres.md) `assess`: Serverless managed PostgreSQL from the Prisma team, with built-in connection pooling, global query caching, and instant provisioning, billed per database operation.
-- [Qdrant](tools/qdrant.md) `assess`: Open-source, Rust-powered vector database built for high-performance similarity search and RAG, with a free cloud tier and top-ranked p50 latency in 2026 benchmarks.
+- [Qdrant](tools/qdrant.md) `assess`: Open-source, Rust-powered vector database built for high-performance similarity search and RAG, with a free cloud tier and top-ranked filtered-search latency in benchmarks.
 - [Railway](tools/railway.md) `assess`: Full-stack cloud platform that deploys apps, databases, and background services from a Git push, with per-second usage-based billing and no server management.
 - [Render](tools/render.md) `assess`: Managed cloud platform for deploying web services, static sites, PostgreSQL databases, Redis instances, and background workers from a Git push.
 - [Sevalla](tools/sevalla.md) `assess`: Heroku-style hosting from Kinsta that deploys Docker-based apps, managed databases, static sites, and S3-compatible object storage on GKE across 25 regions.
@@ -139,7 +139,7 @@ Last refreshed 2026-09-07. 90 tools across 23 problem areas.
 - [Lovable](tools/lovable.md) `assess`: AI app builder that generates full-stack websites from prompts, outputting a React, Tailwind, and Supabase stack with one-click deploy and GitHub sync.
 - [Macroscope](tools/macroscope.md) `assess`: AI code reviewer that maps your codebase with AST analysis to flag high-signal bugs on pull requests and optionally auto-fix or auto-approve low-risk changes.
 - [Rork](tools/rork.md) `assess`: AI app builder that generates complete native mobile apps for iOS and Android from a text description, outputting an Expo and React Native project.
-- [Traycer](tools/traycer.md) `assess`: AI coding assistant that decomposes tasks into step-by-step plans and runs background code review as you work in VS Code.
+- [Traycer](tools/traycer.md) `assess`: AI orchestration workspace that sits above coding agents to decompose tasks into step-by-step plans and run background code review across 22 supported agents including Claude Code and Cursor.
 - [Trigger.dev](tools/trigger-dev.md) `assess`: Managed platform for durable background jobs, scheduled tasks, and AI agent workflows written as plain async TypeScript functions that live in your own repo.
 
 **Held:**
@@ -163,7 +163,7 @@ Last refreshed 2026-09-07. 90 tools across 23 problem areas.
 - [DeepSource](tools/deepsource.md) `assess`: Cloud-hosted code review platform that combines static analysis with AI agents to flag bugs, security issues, and quality problems on every pull request.
 - [Graphite](tools/graphite.md) `assess`: Code review and workflow platform for GitHub built around stacked pull requests, a stack-aware merge queue, and an AI review agent.
 - [Macroscope](tools/macroscope.md) `assess`: AI code reviewer that maps your codebase with AST analysis to flag high-signal bugs on pull requests and optionally auto-fix or auto-approve low-risk changes.
-- [Traycer](tools/traycer.md) `assess`: AI coding assistant that decomposes tasks into step-by-step plans and runs background code review as you work in VS Code.
+- [Traycer](tools/traycer.md) `assess`: AI orchestration workspace that sits above coding agents to decompose tasks into step-by-step plans and run background code review across 22 supported agents including Claude Code and Cursor.
 
 **Held:**
 - [Greptile](tools/greptile.md) `hold`: AI code review agent that indexes an entire codebase and runs a swarm of LLM agents over each pull request to catch cross-file bugs. No free tier, $30/seat floor.
@@ -196,7 +196,7 @@ Last refreshed 2026-09-07. 90 tools across 23 problem areas.
 - [Modal](tools/modal.md) `assess`: Serverless cloud compute platform that runs Python code, GPUs, and isolated sandboxes from a decorator, scaling from zero with per-second billing.
 - [Pipecat](tools/pipecat.md) `assess`: Open-source Python framework for building real-time voice and multimodal conversational AI agents by composing STT, LLM, TTS, and transport services into a pipeline.
 - [Pydantic AI](tools/pydantic-ai.md) `assess`: Python agent framework from the Pydantic team for building production-grade LLM applications with type safety, dependency injection, and typed runtime validation.
-- [Qdrant](tools/qdrant.md) `assess`: Open-source, Rust-powered vector database built for high-performance similarity search and RAG, with a free cloud tier and top-ranked p50 latency in 2026 benchmarks.
+- [Qdrant](tools/qdrant.md) `assess`: Open-source, Rust-powered vector database built for high-performance similarity search and RAG, with a free cloud tier and top-ranked filtered-search latency in benchmarks.
 - [Trigger.dev](tools/trigger-dev.md) `assess`: Managed platform for durable background jobs, scheduled tasks, and AI agent workflows written as plain async TypeScript functions that live in your own repo.
 - [Upstash](tools/upstash.md) `assess`: Serverless data platform offering Redis, a Vector database, and the QStash message queue, all accessible over HTTP and billed per request.
 - [Vapi](tools/vapi.md) `assess`: Developer platform for building voice AI agents that answer and place phone calls, orchestrating swappable STT, LLM, TTS, and telephony providers behind one API.

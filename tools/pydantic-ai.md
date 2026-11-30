@@ -8,9 +8,9 @@ summary: "Python agent framework from the Pydantic team for building production-
 source: scraped
 discovered-via: t3-sponsors
 first-seen: 2026-08-31
-last-researched: 2026-08-31
+last-researched: 2026-11-30
 managed: auto
-homepage: https://ai.pydantic.dev
+homepage: https://pydantic.dev/docs/ai/overview/
 pricing: Free and open-source (MIT license)
 ---
 
@@ -31,11 +31,11 @@ pricing: Free and open-source (MIT license)
 
 **Pricing posture:** Free and open-source; cost is whatever you pay for the LLM APIs and infrastructure you connect to it.
 
-**Reality check:** Reached stable V1.0 in September 2025 and V2.0 on June 23, 2026; API stability risk is gone. Backed by the team behind Pydantic, which is embedded in the OpenAI, Anthropic, and Google SDKs — credible maintenance signal. MindsDB reported a 10× performance improvement after switching from LangChain, attributing gains to explicit output validation eliminating silent retry loops. Main gap is the narrower pre-built tool ecosystem vs LangChain. Logfire integration provides observability out of the box. Good fit for typed-Python shops; adds real overhead if your team doesn't already use Pydantic.
+**Reality check:** Reached stable V1.0 in September 2025 and V2.0 on June 23, 2026; API stability risk is gone. Post-V2 additions include the Pydantic AI Harness (a capability framework for memory, guardrails, and sub-agents), Pax (a terminal coding-agent TUI), realtime voice support, image generation, durable execution on Temporal/DBOS/Prefect, and a Pydantic AI Gateway. Docs have moved to pydantic.dev/docs/ai/. Backed by the team behind Pydantic, which is embedded in the OpenAI, Anthropic, and Google SDKs — credible maintenance signal. Main gap is the narrower pre-built tool ecosystem vs LangChain. Logfire integration provides observability out of the box. The boilerplate claim cuts both ways — more control comes with more explicit wiring; teams that want magic scaffolding are better served by LangChain.
 
 **Links:**
-- [Homepage / Docs](https://ai.pydantic.dev)
+- [Homepage / Docs](https://pydantic.dev/docs/ai/overview/)
 - [GitHub](https://github.com/pydantic/pydantic-ai)
 - [PyPI](https://pypi.org/project/pydantic-ai/)
 
-**Last researched:** 2026-08-31
+**Last researched:** 2026-11-30

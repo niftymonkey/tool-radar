@@ -4,16 +4,16 @@ problem-areas:
   - database
   - ai-agent-infra
 ring: assess
-ring-reasoning: Free cloud tier (single-node, 1 GB RAM; Qdrant's sizing example is ~1M 768-dimensional vectors); fully free to self-host under Apache 2.0; self-serve signup; Premium tier adds SSO and a minimum spend requirement alongside usage billing.
-summary: "Open-source, Rust-powered vector database built for high-performance similarity search and RAG, with a free cloud tier and top-ranked p50 latency in 2026 benchmarks."
-pricing-note: "Free cloud tier; self-hosted always free (Apache 2.0); Cloud Standard/Premium usage-billed hourly"
+ring-reasoning: Free cloud tier (single-node, 0.5 vCPU, 1 GB RAM, 4 GB disk) plus free cloud inference; fully free to self-host under Apache 2.0; self-serve signup; Premium tier adds SSO and a minimum spend requirement alongside usage billing.
+summary: "Open-source, Rust-powered vector database built for high-performance similarity search and RAG, with a free cloud tier and top-ranked filtered-search latency in benchmarks."
+pricing-note: "Free cloud tier (0.5 vCPU, 1 GB RAM, 4 GB disk); self-hosted always free (Apache 2.0); Cloud Standard usage-billed hourly; Premium has a minimum spend"
 source: scraped
 discovered-via: t3-sponsors
 first-seen: 2026-08-31
-last-researched: 2026-08-31
+last-researched: 2026-11-30
 managed: auto
 homepage: https://qdrant.tech
-pricing: Free cloud tier; self-hosted always free (Apache 2.0); Cloud Standard/Premium usage-billed hourly (Premium has a minimum spend)
+pricing: Free cloud tier (0.5 vCPU, 1 GB RAM, 4 GB disk, single-node, includes free cloud inference); self-hosted always free (Apache 2.0); Cloud Standard usage-billed hourly by vCPU/RAM/disk; Premium adds a minimum spend; Hybrid/Private Cloud by quote
 ---
 
 # Qdrant
@@ -31,9 +31,9 @@ pricing: Free cloud tier; self-hosted always free (Apache 2.0); Cloud Standard/P
 - When I want the simplest possible managed vector DB and don't want to tune index parameters — Pinecone serverless trades tuning control for zero-ops
 - When I'm already on a Postgres stack — pgvector may be good enough and eliminates a separate service
 
-**Pricing posture:** Self-hosting is always free; Cloud free tier is a single-node cluster; paid Cloud is usage-billed with no published per-unit rate, so cost projections require the pricing calculator; Premium adds a minimum spend requirement.
+**Pricing posture:** Self-hosting is always free; Cloud free tier is a single-node cluster (0.5 vCPU, 1 GB RAM, 4 GB disk) with free inference; paid Cloud is usage-billed hourly by compute/storage with no published per-unit rate, so cost projections require the pricing calculator; Premium adds a minimum spend requirement.
 
-**Reality check:** In 2026 configuration-matched benchmarks, Qdrant records the lowest p50 latency of major purpose-built vector databases (~4ms vs Pinecone's ~8ms); results are configuration-dependent and vary by dataset, dimensions, recall target, hardware, and concurrency. Community rates self-hosted performance-per-dollar as best-in-class; Weaviate has a more complete hybrid search out of the box, but Qdrant's setup is more manual. The Rust core means low memory footprint, a real advantage on small VMs. Note: self-hosted Qdrant is not secure by default — production deployments require authentication, TLS, and network controls. Cloud opacity on pricing (no published $/GB rates) is the main friction when estimating cost.
+**Reality check:** Community and blog benchmarks consistently rank Qdrant's Rust core at the top of filtered vector search latency; independent results vary significantly by test setup, dataset dimensions, recall target, and concurrency — treat published p50 numbers as directional. Cloud free tier specs updated (confirmed 1 GB RAM, 4 GB disk). New deployment options include Edge (Beta) and Serverless (Waitlist) alongside Managed, Hybrid, and Private Cloud. The free tier now includes native cloud inference, removing the need to bring an external embedding model for quick evaluation. Note: self-hosted Qdrant is not secure by default — production deployments require authentication, TLS, and network controls. Cloud pricing opacity (no published $/GB rates) is the main friction when estimating cost.
 
 **Links:**
 - [Homepage](https://qdrant.tech)
@@ -41,4 +41,4 @@ pricing: Free cloud tier; self-hosted always free (Apache 2.0); Cloud Standard/P
 - [GitHub](https://github.com/qdrant/qdrant)
 - [Benchmarks](https://qdrant.tech/benchmarks/)
 
-**Last researched:** 2026-08-31
+**Last researched:** 2026-11-30
