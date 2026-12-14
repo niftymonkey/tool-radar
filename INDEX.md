@@ -34,7 +34,6 @@ Last refreshed 2026-12-14. 90 tools across 23 problem areas.
 
 - [Vercel](tools/vercel.md) `adopt`: Frontend cloud platform that builds and deploys web apps from a Git push, with deep Next.js integration, a global edge network, and preview deployments.
 - [Bolt.new](tools/bolt-new.md) `assess`: In-browser AI full-stack app builder by StackBlitz that generates, runs, and deploys web apps from prompts inside WebContainers; Bolt Cloud adds databases, auth, and edge functions.
-- [Chef by Convex](tools/chef-by-convex.md) `assess`: AI app builder that generates full-stack web apps from prompts, wiring a React and Tailwind frontend to a Convex backend with database, auth, and real-time UIs.
 - [DNSimple](tools/dnsimple.md) `assess`: Developer-focused DNS hosting and domain registration with a clean dashboard, REST API, one-click service templates, ALIAS records, DNSSEC, and Let's Encrypt automation.
 - [Lovable](tools/lovable.md) `assess`: AI app builder that generates full-stack websites from prompts, outputting a React, Tailwind, and Supabase stack with one-click deploy and GitHub sync.
 - [Modal](tools/modal.md) `assess`: Serverless cloud compute platform that runs Python code, GPUs, and isolated sandboxes from a decorator, scaling from zero with per-second billing.
@@ -47,6 +46,7 @@ Last refreshed 2026-12-14. 90 tools across 23 problem areas.
 **Held**
 
 - [Agentuity](tools/agentuity.md) `hold`: The original Agentuity developer AI-agent cloud platform now redirects to Agent Company, a managed business-AI-employee service starting at $750/month — no longer a self-serve developer tool.
+- [Chef by Convex](tools/chef-by-convex.md) `hold`: AI app builder that generates full-stack web apps from prompts on a Convex backend. Being replaced by Convex; new users directed to start on Convex directly.
 
 ## database
 
@@ -71,12 +71,15 @@ Last refreshed 2026-12-14. 90 tools across 23 problem areas.
 ## backend-platform
 
 - [Appwrite](tools/appwrite.md) `assess`: Open-source backend-as-a-service bundling auth, databases, storage, serverless functions, messaging, realtime, and web hosting — managed cloud or self-hosted via Docker.
-- [Chef by Convex](tools/chef-by-convex.md) `assess`: AI app builder that generates full-stack web apps from prompts, wiring a React and Tailwind frontend to a Convex backend with database, auth, and real-time UIs.
 - [Convex](tools/convex.md) `assess`: Reactive backend platform where database, queries, mutations, scheduling, and auth are written in TypeScript and kept in sync with your frontend automatically.
 - [Netlify](tools/netlify.md) `assess`: Web deployment platform that builds and ships sites and full-stack apps from Git, with serverless functions, deploy previews, and a global edge network.
 - [Payload](tools/payload.md) `assess`: Open-source, TypeScript-native headless CMS and backend framework that installs directly inside a Next.js app, with content schemas defined in code.
 - [SpacetimeDB](tools/spacetimedb.md) `assess`: Database that is also the application server, where server logic (reducers) runs inside the database as WebAssembly modules and state changes are pushed to subscribed clients in real time.
 - [Supabase](tools/supabase.md) `assess`: Open-source Firebase alternative wrapping PostgreSQL with auto-generated REST and GraphQL APIs, built-in auth with Row Level Security, storage, real-time subscriptions, and edge functions.
+
+**Held**
+
+- [Chef by Convex](tools/chef-by-convex.md) `hold`: AI app builder that generates full-stack web apps from prompts on a Convex backend. Being replaced by Convex; new users directed to start on Convex directly.
 
 ## cms
 
@@ -182,13 +185,16 @@ Last refreshed 2026-12-14. 90 tools across 23 problem areas.
 
 - [Augment Code](tools/augment-code.md) `assess`: Agentic AI coding platform whose Context Engine indexes large multi-repo codebases so agents can plan, refactor, and open pull requests with real architectural awareness. Pricing moved to dollar-based usage billing in mid-2026.
 - [Bolt.new](tools/bolt-new.md) `assess`: In-browser AI full-stack app builder by StackBlitz that generates, runs, and deploys web apps from prompts inside WebContainers; Bolt Cloud adds databases, auth, and edge functions.
-- [Chef by Convex](tools/chef-by-convex.md) `assess`: AI app builder that generates full-stack web apps from prompts, wiring a React and Tailwind frontend to a Convex backend with database, auth, and real-time UIs.
 - [Devin](tools/devin.md) `assess`: Autonomous AI software engineer from Cognition that takes a task description, reads your codebase, implements a solution, runs tests, and opens a pull request.
 - [Factory](tools/factory.md) `assess`: Agent-native development platform whose autonomous Droids run real dev tasks (editing files, running commands, pushing changes) from the CLI, browser, and editor.
 - [Kilo Code](tools/kilo.md) `assess`: Open-source AI coding agent for VS Code and JetBrains with 500+ models, zero-markup pricing, and specialized Architect, Code, Debug, and Orchestrator modes.
 - [Lovable](tools/lovable.md) `assess`: AI app builder that generates full-stack websites from prompts, outputting a React, Tailwind, and Supabase stack with one-click deploy and GitHub sync.
 - [Magic Patterns](tools/magicpatterns.md) `assess`: AI prototyping tool that turns prompts, screenshots, or Figma imports into live React and Tailwind UI on an infinite canvas.
 - [Rork](tools/rork.md) `assess`: AI app builder that generates complete native mobile apps for iOS and Android from a text description, outputting an Expo and React Native project.
+
+**Held**
+
+- [Chef by Convex](tools/chef-by-convex.md) `hold`: AI app builder that generates full-stack web apps from prompts on a Convex backend. Being replaced by Convex; new users directed to start on Convex directly.
 
 ## ai-agent-infra
 

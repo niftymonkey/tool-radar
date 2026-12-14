@@ -2,7 +2,7 @@
 name: Appwrite
 problem-areas: [backend-platform, auth, database]
 ring: assess
-ring-reasoning: "A self-serve free tier and $25 Pro plan make Appwrite Cloud reachable, while the open-source code stays free, even though self-hosting carries real operational weight. The free tier freezes on hitting resource limits rather than pausing on inactivity."
+ring-reasoning: "A self-serve free tier and $25 Pro plan make Appwrite Cloud reachable, while the open-source code stays free, even though self-hosting carries real operational weight. The free tier pauses on seven consecutive days without development activity and freezes on hitting resource limits."
 summary: "Open-source backend-as-a-service bundling auth, databases, storage, serverless functions, messaging, realtime, and web hosting — managed cloud or self-hosted via Docker."
 source: scraped
 discovered-via: https://t3.gg/sponsors
@@ -30,9 +30,9 @@ pricing: https://appwrite.io/pricing
 - A quick MVP or internal tool where a single-binary option like PocketBase ships far faster.
 - Self-hosting on tight resources, since the default stack wants 2 to 4 GB RAM across 10-plus containers.
 
-**Pricing posture:** Free tier (up to 2 projects) with 75K monthly active users, 2 GB storage, 5 GB bandwidth. Hitting a resource limit on the free tier freezes the project — Console stays open in read-only mode until you upgrade or free up usage. Pro starts at $25/month per organization with higher resource limits and overage billing instead of freezing. Dedicated database add-ons range from $10 to $4,099/month. The open-source build is free to self-host. "Appwrite Zero" (new) runs with no signup on free limits for one hour.
+**Pricing posture:** Free tier (up to 2 projects) with 75K monthly active users, 2 GB storage, 5 GB bandwidth. Hitting a resource limit on the free tier freezes the project — Console stays open in read-only mode until you upgrade or free up usage. Free-tier projects also pause after 7 consecutive days without development activity in the Console (data preserved; reactivate any time from the Console). Pro starts at $25/month per organization with higher resource limits and overage billing instead of freezing. Dedicated database add-ons range from $10 to $4,099/month. The open-source build is free to self-host. "Appwrite Zero" (new) runs with no signup on free limits for one hour.
 
-**Reality check:** The consistent complaint is operational weight: self-hosting means a multi-container Docker stack where a failed Redis or MariaDB container takes down realtime or everything. Backups and upgrades are entirely your responsibility, and the concept count (projects, collections, buckets, teams, roles, permissions) gives it a steeper learning curve than lighter alternatives. The free-tier freeze on hitting limits (not inactivity) is a gotcha to know upfront — you get read-only access and can't deploy until you're under the limit or upgrade. Reviewers point side-project builders to PocketBase and SQL-heavy apps to Supabase, which has a much larger community and better vibe-coding tool integrations.
+**Reality check:** The consistent complaint is operational weight: self-hosting means a multi-container Docker stack where a failed Redis or MariaDB container takes down realtime or everything. Backups and upgrades are entirely your responsibility, and the concept count (projects, collections, buckets, teams, roles, permissions) gives it a steeper learning curve than lighter alternatives. Two free-tier gotchas: hitting a resource limit freezes the project (read-only Console until you upgrade or free up usage); seven consecutive days without development activity pauses it (data preserved; reactivate any time from the Console). Reviewers point side-project builders to PocketBase and SQL-heavy apps to Supabase, which has a much larger community and better vibe-coding tool integrations.
 
 **Links:** [Homepage](https://appwrite.io) and [Pricing](https://appwrite.io/pricing)
 
