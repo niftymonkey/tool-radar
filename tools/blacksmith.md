@@ -3,11 +3,11 @@ name: Blacksmith
 problem-areas: [ci-cd]
 ring: assess
 ring-reasoning: "A 3,000-free-minute monthly tier, pure usage billing, and a one-line drop-in swap make it easy to evaluate solo; not yet tried personally, so it cannot be promoted past assess."
-summary: "Drop-in replacement for GitHub Actions runners that runs your existing workflows on bare-metal gaming CPUs with co-located caching."
+summary: "Drop-in replacement for GitHub Actions runners that runs your existing workflows on bare-metal gaming CPUs with co-located caching; raised $66M Series C at a $1B valuation in October 2026."
 source: scraped
 discovered-via: https://t3.gg/sponsors
 first-seen: 2026-05-21
-last-researched: 2026-09-07
+last-researched: 2026-12-14
 managed: auto
 homepage: https://blacksmith.sh
 pricing: https://blacksmith.sh/pricing
@@ -28,12 +28,12 @@ pricing: https://blacksmith.sh/pricing
 **When I wouldn't:**
 
 - A project not on GitHub Actions, since it supports nothing else.
-- Needing macOS or GPU runners as a hard requirement, as Linux x64 and ARM are the focus.
+- Needing GPU runners as a hard requirement, since Blacksmith focuses on Linux x64/ARM, Windows, and macOS.
 
-**Pricing posture:** No per-seat fees. Every plan includes 3,000 free minutes per month, then pay-as-you-go from $0.0025/min (Ubuntu ARM), $0.004/min (Ubuntu x64), and $0.008/min (Windows). Docker layer caching and sticky disks are $0.50/GB/month add-ons.
+**Pricing posture:** No per-seat fees. Every plan includes 3,000 free minutes per month, then pay-as-you-go: Ubuntu ARM $0.0025/min (75% savings vs GitHub), Ubuntu x64 $0.004/min (67%), Windows x64 $0.008/min (60%), macOS M4 $0.08/min (35%). Docker layer caching and sticky disks are $0.50/GB/month add-ons. Static IPs are $100/IP/month. Enterprise pricing via sales.
 
-**Reality check:** GitHub added a $0.002/min control-plane fee on all Actions usage in March 2026, which strengthens Blacksmith's value proposition: even including this fee Blacksmith claims 67% total cost savings versus GitHub-hosted runners. Reviews back the speed and observability claims, but flag real caveats: it is GitHub Actions only, Docker acceleration needs Blacksmith-specific actions, and per-minute billing plus separate cache-storage charges make costs harder to predict than a flat plan. Running CI on third-party infrastructure also means trusting them with your secrets and source.
+**Reality check:** Blacksmith raised $66M at a $1 billion valuation in October 2026 (Series C led by Sequoia), making it a unicorn. The company reports 90M+ weekly CI jobs and 17x ARR growth since January 2026. macOS M4 runners are new in 2026. Reviews back the speed and observability claims, with caveats: GitHub Actions only, Docker acceleration needs Blacksmith-specific actions, and per-minute billing plus separate cache-storage charges make costs harder to predict than a flat plan. Running CI on third-party infrastructure also means trusting them with your secrets and source.
 
 **Links:** [Homepage](https://blacksmith.sh) and [Pricing](https://blacksmith.sh/pricing)
 
-**Last researched:** 2026-09-07
+**Last researched:** 2026-12-14

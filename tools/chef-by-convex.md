@@ -7,7 +7,7 @@ summary: "AI app builder that generates full-stack web apps from prompts, wiring
 source: scraped
 discovered-via: https://t3.gg/sponsors
 first-seen: 2026-05-21
-last-researched: 2026-09-07
+last-researched: 2026-12-14
 managed: auto
 homepage: https://chef.convex.dev
 pricing: https://www.convex.dev/pricing
@@ -30,10 +30,10 @@ pricing: https://www.convex.dev/pricing
 - Projects needing pixel-precise or non-Tailwind UI, since styling control is limited.
 - Anything that must ship without a code review, since generated code often leans on `any` and needs type cleanup.
 
-**Pricing posture:** Generous free tier (up to 6 developers, 20 projects, 85,000 Chef AI tokens/month). Professional is $25 per developer/month with higher token and resource limits. Business pricing starts at a $2,500 monthly minimum.
+**Pricing posture:** Generous free tier (up to 6 developers, 20 projects). Professional is $25 per developer/month via the Convex platform, with higher resource limits. Convex Business pricing starts at a $2,500 monthly minimum. Chef itself is open source; costs flow through Convex hosting.
 
-**Reality check:** Hands-on reviews rate it among the few AI builders that actually deliver a working full-stack app, crediting Convex's type-safe APIs and error feedback loop for code correctness. Caveats are consistent: UI customization is mostly Tailwind, generated code often needs cleanup around types and `ts-ignore`, and complex features like pagination need step-by-step prompting. Backend lock-in to Convex is the main strategic tradeoff. Strong for runnable prototypes, expect manual polish before production.
+**Reality check:** Hands-on reviews rate it among the few AI builders that actually deliver a working full-stack app, crediting Convex's type-safe APIs and error feedback loop for code correctness. Product Hunt shows a 4.8/5 rating across reviewers who highlight it working through complex features one chat at a time. Caveats are consistent: UI customization is mostly Tailwind, generated code often needs cleanup around types and `ts-ignore`, and complex features like pagination need step-by-step prompting. Backend lock-in to Convex is the main strategic tradeoff. Strong for runnable prototypes, expect manual polish before production.
 
 **Links:** [Homepage](https://chef.convex.dev) and [Pricing](https://www.convex.dev/pricing)
 
-**Last researched:** 2026-09-07
+**Last researched:** 2026-12-14

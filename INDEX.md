@@ -1,6 +1,6 @@
 # Tool Radar Index
 
-Last refreshed 2026-09-07. 90 tools across 23 problem areas.
+Last refreshed 2026-12-14. 90 tools across 23 problem areas.
 
 ## auth
 
@@ -19,21 +19,21 @@ Last refreshed 2026-09-07. 90 tools across 23 problem areas.
 
 ## ci-cd
 
-- [CodeRabbit](tools/coderabbit.md) `adopt`: AI code review tool that auto-reviews pull requests across GitHub, GitLab, Azure DevOps, and Bitbucket with inline comments and PR summaries.
+- [CodeRabbit](tools/coderabbit.md) `adopt`: AI code review tool that auto-reviews pull requests across GitHub, GitLab, Azure DevOps, and Bitbucket with inline comments and PR summaries; pricing moved to per-review Carrot credits in December 2026.
 - [Vercel](tools/vercel.md) `adopt`: Frontend cloud platform that builds and deploys web apps from a Git push, with deep Next.js integration, a global edge network, and preview deployments.
-- [Blacksmith](tools/blacksmith.md) `assess`: Drop-in replacement for GitHub Actions runners that runs your existing workflows on bare-metal gaming CPUs with co-located caching.
+- [Blacksmith](tools/blacksmith.md) `assess`: Drop-in replacement for GitHub Actions runners that runs your existing workflows on bare-metal gaming CPUs with co-located caching; raised $66M Series C at a $1B valuation in October 2026.
 - [Depot](tools/depot.md) `assess`: Remote build infrastructure that replaces docker build with managed BuildKit machines that keep a warm, persistent cache.
 - [Netlify](tools/netlify.md) `assess`: Web deployment platform that builds and ships sites and full-stack apps from Git, with serverless functions, deploy previews, and a global edge network.
 - [RWX](tools/rwx.md) `assess`: From-first-principles CI/CD platform that models builds as a DAG of cached tasks and lets you run CI against uncommitted local changes.
 
-**Held:**
+**Held**
+
 - [QA Wolf](tools/qa-wolf.md) `hold`: AI-native E2E testing platform providing self-serve Playwright/Appium infrastructure or a fully managed service that writes and maintains your entire test suite.
 
 ## hosting-deploy
 
 - [Vercel](tools/vercel.md) `adopt`: Frontend cloud platform that builds and deploys web apps from a Git push, with deep Next.js integration, a global edge network, and preview deployments.
-- [Agentuity](tools/agentuity.md) `assess`: Full-stack platform for building, deploying, and running AI agents in production, wrapping existing frameworks with one SDK and one CLI.
-- [Bolt.new](tools/bolt-new.md) `assess`: In-browser AI full-stack app builder by StackBlitz that generates, runs, and deploys web apps from prompts inside WebContainers; Bolt V2 adds Bolt Cloud with databases, auth, and edge functions.
+- [Bolt.new](tools/bolt-new.md) `assess`: In-browser AI full-stack app builder by StackBlitz that generates, runs, and deploys web apps from prompts inside WebContainers; Bolt Cloud adds databases, auth, and edge functions.
 - [Chef by Convex](tools/chef-by-convex.md) `assess`: AI app builder that generates full-stack web apps from prompts, wiring a React and Tailwind frontend to a Convex backend with database, auth, and real-time UIs.
 - [DNSimple](tools/dnsimple.md) `assess`: Developer-focused DNS hosting and domain registration with a clean dashboard, REST API, one-click service templates, ALIAS records, DNSSEC, and Let's Encrypt automation.
 - [Lovable](tools/lovable.md) `assess`: AI app builder that generates full-stack websites from prompts, outputting a React, Tailwind, and Supabase stack with one-click deploy and GitHub sync.
@@ -43,6 +43,10 @@ Last refreshed 2026-09-07. 90 tools across 23 problem areas.
 - [Render](tools/render.md) `assess`: Managed cloud platform for deploying web services, static sites, PostgreSQL databases, Redis instances, and background workers from a Git push.
 - [Sevalla](tools/sevalla.md) `assess`: Heroku-style hosting from Kinsta that deploys Docker-based apps, managed databases, static sites, and S3-compatible object storage on GKE across 25 regions.
 - [Zephyr Cloud](tools/zephyr-cloud.md) `assess`: Module Federation deployment platform that captures every bundler build as an immutable version and resolves micro-frontend dependencies automatically across CDN providers.
+
+**Held**
+
+- [Agentuity](tools/agentuity.md) `hold`: The original Agentuity developer AI-agent cloud platform now redirects to Agent Company, a managed business-AI-employee service starting at $750/month — no longer a self-serve developer tool.
 
 ## database
 
@@ -59,7 +63,8 @@ Last refreshed 2026-09-07. 90 tools across 23 problem areas.
 - [Supabase](tools/supabase.md) `assess`: Open-source Firebase alternative wrapping PostgreSQL with auto-generated REST and GraphQL APIs, built-in auth with Row Level Security, storage, real-time subscriptions, and edge functions.
 - [Upstash](tools/upstash.md) `assess`: Serverless data platform offering Redis, a Vector database, and the QStash message queue, all accessible over HTTP and billed per request.
 
-**Held:**
+**Held**
+
 - [ClickHouse](tools/clickhouse.md) `hold`: Open-source column-oriented database for real-time OLAP analytics. No free tier; Basic cloud tier starts at ~$67/month.
 - [SingleStore](tools/singlestore.md) `hold`: Distributed SQL database running transactional, analytical, and vector workloads in one MySQL-compatible engine. Production pricing starts ~$700/month.
 
@@ -87,7 +92,8 @@ Last refreshed 2026-09-07. 90 tools across 23 problem areas.
 - [PostHog](tools/posthog.md) `assess`: Open-source product platform bundling event analytics, session replay, feature flags, A/B testing, surveys, error tracking, and a data warehouse behind a single SDK.
 - [Sentry](tools/sentry.md) `assess`: Error tracking and application monitoring platform capturing exceptions, traces, and performance data across web and mobile apps with SDKs for most major languages.
 
-**Held:**
+**Held**
+
 - [Embrace](tools/embrace.md) `hold`: Mobile and web observability platform built on OpenTelemetry capturing crashes, freezes, network failures, and full user sessions. $80/month paid minimum.
 
 ## product-analytics
@@ -96,8 +102,9 @@ Last refreshed 2026-09-07. 90 tools across 23 problem areas.
 - [PostHog](tools/posthog.md) `assess`: Open-source product platform bundling event analytics, session replay, feature flags, A/B testing, surveys, error tracking, and a data warehouse behind a single SDK.
 - [Sentry](tools/sentry.md) `assess`: Error tracking and application monitoring platform capturing exceptions, traces, and performance data across web and mobile apps with SDKs for most major languages.
 
-**Held:**
-- [Ahrefs](tools/ahrefs.md) `hold`: SEO and content-analysis platform for backlink analysis, keyword research, rank tracking, and site audits. No free trial; prices raised March 2026 — Lite now $129/month.
+**Held**
+
+- [Ahrefs](tools/ahrefs.md) `hold`: SEO and content-analysis platform for backlink analysis, keyword research, rank tracking, and site audits. Starter is $29/month (limited); Lite is $129/month (working tier).
 - [Embrace](tools/embrace.md) `hold`: Mobile and web observability platform built on OpenTelemetry capturing crashes, freezes, network failures, and full user sessions. $80/month paid minimum.
 
 ## feature-flags
@@ -127,11 +134,11 @@ Last refreshed 2026-09-07. 90 tools across 23 problem areas.
 
 ## dev-workflow
 
-- [CodeRabbit](tools/coderabbit.md) `adopt`: AI code review tool that auto-reviews pull requests across GitHub, GitLab, Azure DevOps, and Bitbucket with inline comments and PR summaries.
+- [CodeRabbit](tools/coderabbit.md) `adopt`: AI code review tool that auto-reviews pull requests across GitHub, GitLab, Azure DevOps, and Bitbucket with inline comments and PR summaries; pricing moved to per-review Carrot credits in December 2026.
 - [Wispr Flow](tools/wispr-flow.md) `adopt`: Voice-to-text dictation app that turns natural speech into clean, AI-formatted writing inside any app on Mac, Windows, iOS, and Android.
-- [Augment Code](tools/augment-code.md) `assess`: Agentic AI coding platform whose Context Engine indexes large multi-repo codebases so agents can plan, refactor, and open pull requests with real architectural awareness.
+- [Augment Code](tools/augment-code.md) `assess`: Agentic AI coding platform whose Context Engine indexes large multi-repo codebases so agents can plan, refactor, and open pull requests with real architectural awareness. Pricing moved to dollar-based usage billing in mid-2026.
 - [Axiom](tools/axiom.md) `assess`: Serverless event-data platform that ingests, stores, and queries logs, traces, metrics, and AI telemetry at scale with no sampling and a piped query language (APL).
-- [Bolt.new](tools/bolt-new.md) `assess`: In-browser AI full-stack app builder by StackBlitz that generates, runs, and deploys web apps from prompts inside WebContainers; Bolt V2 adds Bolt Cloud with databases, auth, and edge functions.
+- [Bolt.new](tools/bolt-new.md) `assess`: In-browser AI full-stack app builder by StackBlitz that generates, runs, and deploys web apps from prompts inside WebContainers; Bolt Cloud adds databases, auth, and edge functions.
 - [Browserbase](tools/browserbase.md) `assess`: Managed cloud platform that runs real headless Chromium browsers, drivable over Playwright, Puppeteer, or CDP, so AI agents can navigate the web like a human.
 - [Factory](tools/factory.md) `assess`: Agent-native development platform whose autonomous Droids run real dev tasks (editing files, running commands, pushing changes) from the CLI, browser, and editor.
 - [Graphite](tools/graphite.md) `assess`: Code review and workflow platform for GitHub built around stacked pull requests, a stack-aware merge queue, and an AI review agent.
@@ -142,36 +149,39 @@ Last refreshed 2026-09-07. 90 tools across 23 problem areas.
 - [Traycer](tools/traycer.md) `assess`: AI coding assistant that decomposes tasks into step-by-step plans and runs background code review as you work in VS Code.
 - [Trigger.dev](tools/trigger-dev.md) `assess`: Managed platform for durable background jobs, scheduled tasks, and AI agent workflows written as plain async TypeScript functions that live in your own repo.
 
-**Held:**
+**Held**
+
 - [Greptile](tools/greptile.md) `hold`: AI code review agent that indexes an entire codebase and runs a swarm of LLM agents over each pull request to catch cross-file bugs. No free tier, $30/seat floor.
 - [QA Wolf](tools/qa-wolf.md) `hold`: AI-native E2E testing platform providing self-serve Playwright/Appium infrastructure or a fully managed service that writes and maintains your entire test suite.
 - [Tuple](tools/tuple.md) `hold`: Remote pair-programming app for macOS and Windows built around low-latency screen sharing and seamless shared remote control. No free tier, $30/seat floor.
 
 ## i18n
 
-- [General Translation](tools/general-translation.md) `assess`: AI-powered i18n toolkit for React and Next.js whose \<T\> wrapper translates literal JSX at build time, so UI copy needs no extracted translation key.
+- [General Translation](tools/general-translation.md) `assess`: AI-powered i18n toolkit for React and Next.js whose <T> wrapper translates literal JSX at build time, so UI copy needs no extracted translation key.
 
 ## cost-optimization
 
 
-**Held:**
+**Held**
+
 - [Milkstraw](tools/milkstraw.md) `hold`: AWS cost optimization service that injects shareable savings commitments into your AWS Organization to apply Savings Plan discounts. Value only at non-trivial cloud scale.
 
 ## ai-code-review
 
-- [CodeRabbit](tools/coderabbit.md) `adopt`: AI code review tool that auto-reviews pull requests across GitHub, GitLab, Azure DevOps, and Bitbucket with inline comments and PR summaries.
+- [CodeRabbit](tools/coderabbit.md) `adopt`: AI code review tool that auto-reviews pull requests across GitHub, GitLab, Azure DevOps, and Bitbucket with inline comments and PR summaries; pricing moved to per-review Carrot credits in December 2026.
 - [DeepSource](tools/deepsource.md) `assess`: Cloud-hosted code review platform that combines static analysis with AI agents to flag bugs, security issues, and quality problems on every pull request.
 - [Graphite](tools/graphite.md) `assess`: Code review and workflow platform for GitHub built around stacked pull requests, a stack-aware merge queue, and an AI review agent.
 - [Macroscope](tools/macroscope.md) `assess`: AI code reviewer that maps your codebase with AST analysis to flag high-signal bugs on pull requests and optionally auto-fix or auto-approve low-risk changes.
 - [Traycer](tools/traycer.md) `assess`: AI coding assistant that decomposes tasks into step-by-step plans and runs background code review as you work in VS Code.
 
-**Held:**
+**Held**
+
 - [Greptile](tools/greptile.md) `hold`: AI code review agent that indexes an entire codebase and runs a swarm of LLM agents over each pull request to catch cross-file bugs. No free tier, $30/seat floor.
 
 ## ai-coding-agents
 
-- [Augment Code](tools/augment-code.md) `assess`: Agentic AI coding platform whose Context Engine indexes large multi-repo codebases so agents can plan, refactor, and open pull requests with real architectural awareness.
-- [Bolt.new](tools/bolt-new.md) `assess`: In-browser AI full-stack app builder by StackBlitz that generates, runs, and deploys web apps from prompts inside WebContainers; Bolt V2 adds Bolt Cloud with databases, auth, and edge functions.
+- [Augment Code](tools/augment-code.md) `assess`: Agentic AI coding platform whose Context Engine indexes large multi-repo codebases so agents can plan, refactor, and open pull requests with real architectural awareness. Pricing moved to dollar-based usage billing in mid-2026.
+- [Bolt.new](tools/bolt-new.md) `assess`: In-browser AI full-stack app builder by StackBlitz that generates, runs, and deploys web apps from prompts inside WebContainers; Bolt Cloud adds databases, auth, and edge functions.
 - [Chef by Convex](tools/chef-by-convex.md) `assess`: AI app builder that generates full-stack web apps from prompts, wiring a React and Tailwind frontend to a Convex backend with database, auth, and real-time UIs.
 - [Devin](tools/devin.md) `assess`: Autonomous AI software engineer from Cognition that takes a task description, reads your codebase, implements a solution, runs tests, and opens a pull request.
 - [Factory](tools/factory.md) `assess`: Agent-native development platform whose autonomous Droids run real dev tasks (editing files, running commands, pushing changes) from the CLI, browser, and editor.
@@ -182,7 +192,6 @@ Last refreshed 2026-09-07. 90 tools across 23 problem areas.
 
 ## ai-agent-infra
 
-- [Agentuity](tools/agentuity.md) `assess`: Full-stack platform for building, deploying, and running AI agents in production, wrapping existing frameworks with one SDK and one CLI.
 - [Arcjet](tools/arcjet.md) `assess`: Developer-first security SDK that runs inline in your application code, providing rate limiting, bot detection, WAF, email validation, and AI prompt-injection protection.
 - [Browserbase](tools/browserbase.md) `assess`: Managed cloud platform that runs real headless Chromium browsers, drivable over Playwright, Puppeteer, or CDP, so AI agents can navigate the web like a human.
 - [Cognee](tools/cognee.md) `assess`: Open-source AI agent memory control plane that combines vector search and knowledge graphs to give agents persistent, structured memory with traceable retrieval.
@@ -201,7 +210,9 @@ Last refreshed 2026-09-07. 90 tools across 23 problem areas.
 - [Upstash](tools/upstash.md) `assess`: Serverless data platform offering Redis, a Vector database, and the QStash message queue, all accessible over HTTP and billed per request.
 - [Vapi](tools/vapi.md) `assess`: Developer platform for building voice AI agents that answer and place phone calls, orchestrating swappable STT, LLM, TTS, and telephony providers behind one API.
 
-**Held:**
+**Held**
+
+- [Agentuity](tools/agentuity.md) `hold`: The original Agentuity developer AI-agent cloud platform now redirects to Agent Company, a managed business-AI-employee service starting at $750/month — no longer a self-serve developer tool.
 - [Ragie](tools/ragie.md) `hold`: Fully managed RAG API that ingests, parses, chunks, indexes, and retrieves content across text, PDFs, images, audio, and video. Cheapest real plan is $100/month.
 - [Zep](tools/zep.md) `hold`: Managed temporal knowledge graph memory platform for AI agents that tracks how facts change over time. Free tier exhausts in days; Pro is $99/month.
 
@@ -223,7 +234,8 @@ Last refreshed 2026-09-07. 90 tools across 23 problem areas.
 - [Vapi](tools/vapi.md) `assess`: Developer platform for building voice AI agents that answer and place phone calls, orchestrating swappable STT, LLM, TTS, and telephony providers behind one API.
 - [Voyage AI](tools/voyage-ai.md) `assess`: Specialized text embedding API with a 32K-token context window, domain-specific variants (code, legal, finance), and multimodal support optimized for retrieval accuracy.
 
-**Held:**
+**Held**
+
 - [Ragie](tools/ragie.md) `hold`: Fully managed RAG API that ingests, parses, chunks, indexes, and retrieves content across text, PDFs, images, audio, and video. Cheapest real plan is $100/month.
 
 ## ai-web-data
@@ -234,7 +246,8 @@ Last refreshed 2026-09-07. 90 tools across 23 problem areas.
 - [Kernel](tools/kernel.md) `assess`: Cloud browser infrastructure for AI agents that spins up sandboxed Chromium on unikernels in under 300ms, with session persistence, live view, and stealth mode.
 - [Parallel](tools/parallel.md) `assess`: Web research API for AI developers that accepts a high-level research objective and returns structured, cited results with confidence scores.
 
-**Held:**
+**Held**
+
 - [Bright Data](tools/bright-data.md) `hold`: Enterprise web-data platform combining the largest residential proxy network with scraping APIs and pre-built datasets for collecting public web data at scale.
 
 ## background-jobs
