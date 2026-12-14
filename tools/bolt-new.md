@@ -30,7 +30,7 @@ pricing: https://bolt.new/pricing
 - Anything with paying users, payments, or regulated data, where the generated backend still needs a hardening pass first.
 - Long-running projects past initial validation, where token-based pricing inverts and every fix costs tokens.
 
-**Pricing posture:** Free tier with 1M monthly tokens (300K daily cap), public projects only, tokens do not roll over. Pro is $25/month with 10M tokens, no daily limit, and tokens roll over for up to two months. Teams is $30/month per paid seat. Yearly billing saves up to 28%.
+**Pricing posture:** Free tier with 1M monthly tokens (300K daily cap), public and private projects, tokens do not roll over. Pro is $25/month with 10M tokens, no daily limit, and tokens roll over for up to two months. Teams is $30/month per paid seat. Yearly billing saves up to 28%.
 
 **Reality check:** Bolt Cloud adds legitimate backend infrastructure (Netlify hosting, Supabase databases and auth), narrowing the gap to production-grade tools. However, practitioners still report a quality cliff: the AI hallucinates signatures, regenerates working code, and projects lack rollback for database state. Security concerns persist — generated apps can ship with weak auth rules or exposed keys without a review pass. Token consumption is unpredictable and cost-spirals remain the top churn reason. Treat it as an excellent prototyper; evaluate Bolt Cloud's backend for production use case by case with a security review.
 

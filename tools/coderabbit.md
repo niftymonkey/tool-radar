@@ -30,7 +30,7 @@ pricing: https://www.coderabbit.ai/pricing
 - When I need cross-repo or system-level reasoning, since reviews only see the diff and nearby files.
 - When I want a tool that blocks merges on its own findings, which it does not do.
 
-**Pricing posture:** Free for open-source public repos. For private repos, pricing moved in December 2026 from per-seat billing to per-review Carrot credits ($1 per Carrot): Essentials reviews cost 1 Carrot (up to 25 files), Advanced reviews cost 3 Carrots (up to 50 files, adds security features). Enterprise is custom. Existing seat-based subscribers keep their grandfathered rates.
+**Pricing posture:** Free for open-source public repos. For private repos, pricing moved in December 2026 from per-seat billing to per-review Carrot credits ($1 per Carrot): Essentials reviews cost 1 Carrot per 25-file increment (a 26-file PR costs 2 Carrots), Advanced reviews cost 3 Carrots per 50-file increment; re-reviews and incremental pushes incur separate charges. Enterprise is custom. Existing seat-based subscribers keep their grandfathered rates.
 
 **Reality check:** Independent 2026 benchmarks put false positives around 2 per review, low for the category, but reviewers still report 8 to 15 comments on a 30-line PR with maybe 2 or 3 worth acting on. Context is shallow: it misses bugs needing whole-codebase understanding, and expect a 2 to 4 week tuning period. The December 2026 pricing shift to per-review Carrots is a material model change — costs are more variable than seat-based billing, though the per-review structure is predictable per PR. The Issue Planner and Verify QA expand the tool from reviewer to issue-to-code pipeline. Treat it as a first-pass reviewer and planning aid, not a replacement for human judgment.
 
