@@ -141,8 +141,9 @@ Grid, Agentuity, Agora, Ahrefs, Appwrite, Arcjet, Augment Code, Axiom,
 Blacksmith, Bolt.new, Bright Data, Browserbase, Chef by Convex, Clerk,
 CodeRabbit. Key changes: Agentuity.com now redirects to Agent Company
 (agentcompany.com), a managed B2B AI-employee service at $750+/month — ring
-changed from assess to hold. Agora RTC rate updated to $0.59/1,000 minutes
-(unified rate, down from $0.99 voice / $3.99 HD video). Augment Code retired
+changed from assess to hold. Agora RTC billing confirmed as $0.99/1,000
+Standard minutes (audio 1:1, HD video at 4:1, ~$3.96/1,000 actual video
+minutes); the $0.59/1,000 rate applies to AI Noise Suppression only. Augment Code retired
 the credit model for dollar-based usage billing (Standard $20/month flat,
 Business $100/month). Arcjet pricing restructured: Individual $25/month,
 Startup $299/month; free tier hard-capped at 10K requests/month. CodeRabbit
