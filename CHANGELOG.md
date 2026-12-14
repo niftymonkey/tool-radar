@@ -132,3 +132,29 @@ Graphite, AG Grid, Ahrefs, DeepSource, Agora, Bright Data, SpacetimeDB.
 Rings: 11 assess, 4 hold (Ragie, Tuple, Ahrefs, Bright Data). Corrected 4
 over-tagged problem-areas. The catalog now holds 60 tool entries across all
 22 problem areas: 3 adopt, 8 hold, 49 assess.
+
+## 2026-12-14
+
+Stale re-research pass. Re-researched 15 tools whose `last-researched` date
+was older than 90 days and not covered by any open refresh pull request: AG
+Grid, Agentuity, Agora, Ahrefs, Appwrite, Arcjet, Augment Code, Axiom,
+Blacksmith, Bolt.new, Bright Data, Browserbase, Chef by Convex, Clerk,
+CodeRabbit. Key changes: Agentuity.com now redirects to Agent Company
+(agentcompany.com), a managed B2B AI-employee service at $750+/month — ring
+changed from assess to hold. Agora RTC billing confirmed as $0.99/1,000
+Standard minutes (interactive audio 1:1, interactive HD 4:1, ~$3.96/1,000 actual video
+minutes); broadcast-streaming audience audio is $0.59/1,000 actual audience audio minutes (1:0.57 Standard-minute
+conversion); audience HD video uses 2:1 conversion (~$1.98/1,000 actual
+minutes). Augment Code retired
+the credit model for dollar-based usage billing (Standard $20/month flat,
+Business $100/month). Arcjet pricing restructured: Individual $25/month,
+Startup $299/month; free tier hard-capped at 10K requests/month. CodeRabbit
+switched from seat-based pricing to per-review Carrot credits ($1 Essentials,
+$3 Advanced) in December 2026 — ring preserved at adopt per curated-entry
+rules. AG Grid Enterprise confirmed as perpetual (not annual subscription) at
+$999/developer; AG Studio subscription product launched October 2026.
+Appwrite free tier now freezes (not pauses on inactivity) when hitting
+resource limits. Blacksmith raised $66M Series C at $1B valuation; added
+macOS M4 runners. Bright Data added free tiers for SERP API and Web Scraper
+API. Bolt.new Hobby tier removed; Free + Pro ($25) remain. Scrape sources:
+no new in-scope tools found this run. Queue: empty.

@@ -1,39 +1,38 @@
 ---
 name: Agentuity
 problem-areas: [ai-agent-infra, hosting-deploy]
-ring: assess
-ring-reasoning: "Self-serve signup with $5 free credits and pure usage-based pricing fits a side project, but the platform is young and integrations are all code you write yourself, so it cannot be promoted without hands-on use."
-summary: "Full-stack platform for building, deploying, and running AI agents in production, wrapping existing frameworks with one SDK and one CLI."
+ring: hold
+ring-reasoning: "agentuity.com now redirects to agentcompany.com, a managed AI-employee service with entry pricing at $750/month plus a $2,500 setup fee; the original self-serve developer infrastructure platform described in earlier research is no longer available at the original URL."
+summary: "The original Agentuity developer AI-agent cloud platform now redirects to Agent Company, a managed business-AI-employee service starting at $750/month — no longer a self-serve developer tool."
 source: scraped
 discovered-via: https://t3.gg/sponsors
 first-seen: 2026-05-21
-last-researched: 2026-09-07
+last-researched: 2026-12-14
 managed: auto
-homepage: https://agentuity.com
-pricing: https://agentuity.com/pricing
+homepage: https://agentcompany.com
+pricing: https://agentcompany.com/pricing
 ---
 
 # Agentuity
 
-**What it is:** A full-stack platform for building, deploying, and running AI agents in production, wrapping existing frameworks (Mastra, AI SDK, custom code) with one SDK and one CLI.
+**What it is:** Agentuity's original domain (agentuity.com) now redirects to Agent Company (agentcompany.com), a managed service that builds and operates AI agents handling recurring business workflows such as quote generation, work orders, and outbound sales — set up around how your business already works.
 
-**Problem it solves:** Gets an AI agent from local code to a live production endpoint with one deploy command, with SSL, DNS, observability, and rate limiting handled, so a solo builder skips agent-specific DevOps.
+**Problem it solves:** Automates recurring, structured business tasks with AI agents built and maintained by Agent Company, reducing manual labor on processes like estimates or lead qualification.
 
 **When I'd reach for it:**
 
-- Shipping a long-running or stateful agent that does not fit a normal request-response host like Vercel.
-- A side project where you want session-level debugging and evals against live traffic without wiring it up yourself.
-- An agent that needs sandboxed code execution, storage, and webhook or email triggers as built-in tools.
+- An established business needing a managed AI automation for a specific recurring workflow and willing to pay enterprise prices.
+- A company that wants the AI agent built and operated by a vendor rather than coding it themselves.
 
 **When I wouldn't:**
 
-- A simple stateless LLM call that a serverless function handles fine.
-- When you need a predictable flat monthly bill rather than usage that varies with every session.
+- Any solo or side-project use: entry pricing starts at $750/month plus a $2,500 one-time setup fee.
+- Building a developer-infrastructure product — the original Agentuity platform (agent-native cloud, CLI deploy, session debugging) is no longer available at the original URL.
 
-**Pricing posture:** $5 in one-time signup credits, no card required, no ongoing free tier. After that, pure usage-based billing on compute units, storage commands, and bandwidth, with no per-seat fees.
+**Pricing posture:** Agent Employee: $750/month plus $2,500 one-time setup. Agent Employee+: $1,500/month plus $4,000 setup. Agent Team: from $2,500/month plus $5,000 setup. No free tier, no self-serve signup.
 
-**Reality check:** The platform remains young and comparisons flag real friction: there is no monthly credit allowance or plan tiers, so the bill is fully variable and hard to forecast, and every integration is code you write and maintain rather than a connector. Usage rates are published on the pricing page; some third-party trackers (Capterra) list it as "Contact vendor", which appears to lag the actual pricing page. Public docs have improved but the platform is not yet comparable to mature hosting alternatives.
+**Reality check:** The original Agentuity V1 cloud platform launched February 2026, backed by $4M seed funding, and was positioned as a developer-facing agent-native cloud. By late 2026 the domain redirects to agentcompany.com, a completely different product: a managed B2B AI-employee service priced for established businesses. PitchBook lists agentcompany.com as the company website. This is a full pivot from developer infrastructure to managed-service. Alternative developer-focused platforms include Modal, Railway, and Render for general compute, or LiveKit Agents and Pipecat for voice-agent infrastructure.
 
-**Links:** [Homepage](https://agentuity.com) and [Pricing](https://agentuity.com/pricing)
+**Links:** [Homepage](https://agentcompany.com) and [Pricing](https://agentcompany.com/pricing)
 
-**Last researched:** 2026-09-07
+**Last researched:** 2026-12-14

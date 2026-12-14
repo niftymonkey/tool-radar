@@ -7,7 +7,7 @@ summary: "Managed cloud platform that runs real headless Chromium browsers, driv
 source: scraped
 discovered-via: https://t3.gg/sponsors
 first-seen: 2026-05-21
-last-researched: 2026-09-07
+last-researched: 2026-12-14
 managed: auto
 homepage: https://browserbase.com
 pricing: https://browserbase.com/pricing
@@ -27,13 +27,13 @@ pricing: https://browserbase.com/pricing
 
 **When I wouldn't:**
 
-- A high-volume scraper or agent opening hundreds of sessions a day, where per-minute billing compounds into hundreds of dollars a month.
+- A high-volume scraper or agent opening hundreds of sessions a day, where per-hour billing compounds into hundreds of dollars a month.
 - Any workload that must be self-hosted or kept on your own infrastructure, since Browserbase is fully managed only.
 
-**Pricing posture:** Free tier gives 1 browser hour, 3 concurrent browsers, and $5 of model tokens. Developer is $20/month for 100 browser hours then $0.12/hour. Startup is $99/month. Billing is account-level, not per seat, and residential proxies cost extra on lower tiers.
+**Pricing posture:** Free tier gives 1 browser hour and 3 concurrent browsers. Developer is $20/month for 100 browser hours and 25 concurrent browsers, then $0.12/hour. Startup is $99/month for 500 hours and 100 concurrent browsers, then $0.10/hour. Scale is custom. Billing is account-level, not per seat; residential proxies cost extra on lower tiers.
 
-**Reality check:** 2026 reviews call Browserbase the polish leader: best developer experience, cleanest docs, and session replay no competitor matches. The platform has expanded beyond raw browser sessions to include a Model Gateway (unified LLM billing), search and fetch APIs, and Runtime for deploying agents directly. The recurring warnings are cost and lock-in: roughly $0.10 per session means an agent doing hundreds of daily sessions can hit hundreds of dollars a month, residential IPs are an extra charge on cheaper tiers, and there is no self-hosted option. Reviewers also note 5 to 10 second cold starts, CAPTCHA interruptions, and occasional instability on long sessions. Steel and Browserless are the cited alternatives when cost or self-hosting matters.
+**Reality check:** 2026 reviews continue to call Browserbase the polish leader: best developer experience, cleanest docs, and session replay no competitor matches. New in 2026: Browserbase Agents (June 2026), pause-and-resume for agent runs, webhooks in functions, and MP4 session-recording downloads. The recurring warnings are cost and lock-in: roughly $0.10–$0.12 per session hour means an agent doing hundreds of daily sessions can hit hundreds of dollars a month, residential IPs are an extra charge on cheaper tiers, and there is no self-hosted option. Reviewers also note 5 to 10 second cold starts and occasional instability on long sessions. Steel and Browserless are the cited alternatives when cost or self-hosting matters.
 
 **Links:** [Homepage](https://browserbase.com) and [Pricing](https://browserbase.com/pricing)
 
-**Last researched:** 2026-09-07
+**Last researched:** 2026-12-14
