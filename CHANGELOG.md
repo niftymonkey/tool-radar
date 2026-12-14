@@ -142,8 +142,8 @@ Blacksmith, Bolt.new, Bright Data, Browserbase, Chef by Convex, Clerk,
 CodeRabbit. Key changes: Agentuity.com now redirects to Agent Company
 (agentcompany.com), a managed B2B AI-employee service at $750+/month — ring
 changed from assess to hold. Agora RTC billing confirmed as $0.99/1,000
-Standard minutes (audio 1:1, HD video at 4:1, ~$3.96/1,000 actual video
-minutes); broadcast-streaming audience audio is $0.59/1,000 Standard minutes (1:0.57
+Standard minutes (interactive audio 1:1, interactive HD 4:1, ~$3.96/1,000 actual video
+minutes); broadcast-streaming audience audio is $0.59/1,000 actual audience audio minutes (1:0.57 Standard-minute
 conversion); audience HD video uses 2:1 conversion (~$1.98/1,000 actual
 minutes). Augment Code retired
 the credit model for dollar-based usage billing (Standard $20/month flat,
