@@ -132,3 +132,7 @@ Graphite, AG Grid, Ahrefs, DeepSource, Agora, Bright Data, SpacetimeDB.
 Rings: 11 assess, 4 hold (Ragie, Tuple, Ahrefs, Bright Data). Corrected 4
 over-tagged problem-areas. The catalog now holds 60 tool entries across all
 22 problem areas: 3 adopt, 8 hold, 49 assess.
+
+## 2026-12-21
+
+Scheduled weekly refresh. Scraped t3-sponsors source (sponsors.ts). Found 1 new in-scope candidate: Superwhisper. No candidates were pending on open refresh PRs (the open refresh branches only modify existing entries). Previously rejected out-of-scope items stand and are not re-litigated: Infinite Red, DockYard (consultancies), G2i (hiring marketplace), Notion, Superhuman (general productivity), Fondo (accounting), Mercury (banking), Boot.dev, Epic Web, Frontend Masters, Code Crafters (education), Eight Sleep (lifestyle). Added 1 tool entry: Superwhisper (assess, dev-workflow) — cross-platform dictation app with offline/local transcription; free tier, Pro about $8.49/month (pricing page text renders it as "$849"), yearly and lifetime options; community signal is mostly vendor-authored comparisons, flagged in the entry. No queue items to drain. Step 6 (stale re-research) skipped this run. INDEX.md regenerated; catalog now holds 91 tool entries across 23 problem areas: 4 adopt, 11 hold, 76 assess.
