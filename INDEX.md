@@ -1,6 +1,6 @@
 # Tool Radar Index
 
-Last refreshed 2026-09-07. 90 tools across 23 problem areas.
+Last refreshed 2026-12-28. 91 tools across 23 problem areas.
 
 ## auth
 
@@ -139,6 +139,7 @@ Last refreshed 2026-09-07. 90 tools across 23 problem areas.
 - [Lovable](tools/lovable.md) `assess`: AI app builder that generates full-stack websites from prompts, outputting a React, Tailwind, and Supabase stack with one-click deploy and GitHub sync.
 - [Macroscope](tools/macroscope.md) `assess`: AI code reviewer that maps your codebase with AST analysis to flag high-signal bugs on pull requests and optionally auto-fix or auto-approve low-risk changes.
 - [Rork](tools/rork.md) `assess`: AI app builder that generates complete native mobile apps for iOS and Android from a text description, outputting an Expo and React Native project.
+- [Superwhisper](tools/superwhisper.md) `assess`: Voice-to-text dictation app for Mac, Windows, Linux, iOS, and Android that can transcribe offline with local models. Free tier; Pro about $8.49/month.
 - [Traycer](tools/traycer.md) `assess`: AI coding assistant that decomposes tasks into step-by-step plans and runs background code review as you work in VS Code.
 - [Trigger.dev](tools/trigger-dev.md) `assess`: Managed platform for durable background jobs, scheduled tasks, and AI agent workflows written as plain async TypeScript functions that live in your own repo.
 
